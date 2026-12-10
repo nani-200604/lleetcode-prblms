@@ -75,4 +75,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nani-200604/lleetcode-prblms/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1603-design-parking-system](https://github.com/nani-200604/lleetcode-prblms/tree/main/1603-design-parking-system/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1603-design-parking-system](https://github.com/nani-200604/lleetcode-prblms/tree/main/1603-design-parking-system/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1603-design-parking-system](https://github.com/nani-200604/lleetcode-prblms/tree/main/1603-design-parking-system/) | Easy |
 <!---LeetCode Topics End-->
