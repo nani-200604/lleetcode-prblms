@@ -22,6 +22,7 @@
 | [0520-detect-capital](https://github.com/nani-200604/lleetcode-prblms/tree/main/0520-detect-capital/) | Easy |
 | [0856-score-of-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nani-200604/lleetcode-prblms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1108-defanging-an-ip-address](https://github.com/nani-200604/lleetcode-prblms/tree/main/1108-defanging-an-ip-address/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
