@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
+| [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -20,6 +21,7 @@
 | [0014-longest-common-prefix](https://github.com/nani-200604/lleetcode-prblms/tree/main/0014-longest-common-prefix/) | Easy |
 | [0022-generate-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
 | [0520-detect-capital](https://github.com/nani-200604/lleetcode-prblms/tree/main/0520-detect-capital/) | Easy |
 | [0856-score-of-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nani-200604/lleetcode-prblms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -96,4 +98,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
