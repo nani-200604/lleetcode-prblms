@@ -20,6 +20,7 @@
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/nani-200604/lleetcode-prblms/tree/main/0014-longest-common-prefix/) | Easy |
 | [0022-generate-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0022-generate-parentheses/) | Medium |
+| [0058-length-of-last-word](https://github.com/nani-200604/lleetcode-prblms/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
 | [0520-detect-capital](https://github.com/nani-200604/lleetcode-prblms/tree/main/0520-detect-capital/) | Easy |
