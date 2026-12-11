@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -23,6 +24,7 @@
 | [0856-score-of-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nani-200604/lleetcode-prblms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/nani-200604/lleetcode-prblms/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
