@@ -23,6 +23,7 @@
 | [0058-length-of-last-word](https://github.com/nani-200604/lleetcode-prblms/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
+| [0344-reverse-string](https://github.com/nani-200604/lleetcode-prblms/tree/main/0344-reverse-string/) | Easy |
 | [0520-detect-capital](https://github.com/nani-200604/lleetcode-prblms/tree/main/0520-detect-capital/) | Easy |
 | [0709-to-lower-case](https://github.com/nani-200604/lleetcode-prblms/tree/main/0709-to-lower-case/) | Easy |
 | [0856-score-of-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0856-score-of-parentheses/) | Medium |
@@ -100,6 +101,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
+| [0344-reverse-string](https://github.com/nani-200604/lleetcode-prblms/tree/main/0344-reverse-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
