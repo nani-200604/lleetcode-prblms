@@ -29,6 +29,7 @@
 | [0856-score-of-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nani-200604/lleetcode-prblms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/nani-200604/lleetcode-prblms/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/nani-200604/lleetcode-prblms/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -102,6 +103,7 @@
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/nani-200604/lleetcode-prblms/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/nani-200604/lleetcode-prblms/tree/main/0344-reverse-string/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/nani-200604/lleetcode-prblms/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
