@@ -15,6 +15,7 @@
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/nani-200604/lleetcode-prblms/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nani-200604/lleetcode-prblms/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -41,6 +42,7 @@
 | [0014-longest-common-prefix](https://github.com/nani-200604/lleetcode-prblms/tree/main/0014-longest-common-prefix/) | Easy |
 | [0084-largest-rectangle-in-histogram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nani-200604/lleetcode-prblms/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nani-200604/lleetcode-prblms/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
@@ -116,5 +118,26 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## K-D Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 <!---LeetCode Topics End-->
