@@ -15,6 +15,7 @@
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/nani-200604/lleetcode-prblms/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
+| [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nani-200604/lleetcode-prblms/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 ## String
@@ -140,4 +141,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
