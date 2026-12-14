@@ -8,6 +8,7 @@
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
 | [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -33,12 +34,14 @@
 | [1108-defanging-an-ip-address](https://github.com/nani-200604/lleetcode-prblms/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/nani-200604/lleetcode-prblms/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nani-200604/lleetcode-prblms/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/nani-200604/lleetcode-prblms/tree/main/0014-longest-common-prefix/) | Easy |
 | [0084-largest-rectangle-in-histogram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
+| [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nani-200604/lleetcode-prblms/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nani-200604/lleetcode-prblms/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 ## Stack
@@ -113,4 +116,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0242-valid-anagram/) | Easy |
+| [2418-sort-the-people](https://github.com/nani-200604/lleetcode-prblms/tree/main/2418-sort-the-people/) | Easy |
 <!---LeetCode Topics End-->
