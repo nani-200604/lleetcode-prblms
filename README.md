@@ -124,6 +124,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/nani-200604/lleetcode-prblms/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/nani-200604/lleetcode-prblms/tree/main/0191-number-of-1-bits/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Geometry
@@ -145,6 +146,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/nani-200604/lleetcode-prblms/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/nani-200604/lleetcode-prblms/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
 ## Recursion
