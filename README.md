@@ -13,6 +13,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/nani-200604/lleetcode-prblms/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/nani-200604/lleetcode-prblms/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
@@ -42,6 +43,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/nani-200604/lleetcode-prblms/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0066-plus-one](https://github.com/nani-200604/lleetcode-prblms/tree/main/0066-plus-one/) | Easy |
 | [0084-largest-rectangle-in-histogram](https://github.com/nani-200604/lleetcode-prblms/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
