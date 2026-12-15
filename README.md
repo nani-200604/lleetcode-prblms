@@ -15,6 +15,7 @@
 | [0013-roman-to-integer](https://github.com/nani-200604/lleetcode-prblms/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/nani-200604/lleetcode-prblms/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/nani-200604/lleetcode-prblms/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/nani-200604/lleetcode-prblms/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/nani-200604/lleetcode-prblms/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/nani-200604/lleetcode-prblms/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -76,6 +77,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/nani-200604/lleetcode-prblms/tree/main/0022-generate-parentheses/) | Medium |
+| [0070-climbing-stairs](https://github.com/nani-200604/lleetcode-prblms/tree/main/0070-climbing-stairs/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,4 +159,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/nani-200604/lleetcode-prblms/tree/main/0231-power-of-two/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/nani-200604/lleetcode-prblms/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
